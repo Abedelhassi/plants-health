@@ -1,0 +1,48 @@
+# 1. استبعاد قواعد البيانات والملفات الخام الثقيلة فقط
+eppocodes_all.sqlite
+*.sqlite
+*.db
+*.zip
+*.tar.gz
+*.rar
+
+# 2. الإبقاء على جميع ملفات Notebooks والـ Datasets النظيفة والنهائية
+!*.ipynb
+!output/
+!output/master_knowledge_graph.json
+!output/master_agricultural_ontology.owl
+!output/master_agricultural_kb.pl
+!output/clean_usda/
+!output/clean_usda/*.csv
+
+# 3. ملفات Python و Jupyter المؤقتة
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+.venv/
+venv/
+env/
+
+# 4. ملفات النظام والمحررات
+.DS_Store
+Thumbs.db
+desktop.ini
+.vscode/
+.idea/
+
+# USDA heavy raw downloads
+usda/downloads_from_json/
+*.fasta
+*.gff
+
+# Ignore all heavy raw datasets & large files
+usda/downloads_from_json/
+*.fasta
+*.gff
+*.gff3
+*.fa
+*.sqlite
+*.db
+*.zip
+*.tar.gz
+*.rar
